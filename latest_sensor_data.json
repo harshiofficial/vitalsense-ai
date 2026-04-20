@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-02-11T23:48:49.146745",
+  "connected": true,
+  "sensor_data": {
+    "heartRate": 73.8,
+    "spO2": 93.8,
+    "temperature": 30.9,
+    "motion": {
+      "x": -0.01,
+      "y": -0.2,
+      "z": 1.07,
+      "detected": 

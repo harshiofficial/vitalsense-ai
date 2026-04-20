@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalSense AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+        }
+        
+        /* Reduce all heading sizes */
+        h1 { font-size: 1.0625rem !important; }
+        h2 { font-size: 1rem !important; }
+        h3 { font-size: 0.9375rem !important; }
+        
+        /* Reduce Tailwind text size classes */
+        .text-xs { font-size: 0.6875rem !important; }
+        .text-sm { font-size: 0.8125rem !important; }
+        .text-base { font-size: 0.875rem !important; }
+        .text-lg { font-size: 1rem !important; }
+        .text-xl { font-size: 1.125rem !important; }
+        .text-2xl { font-size: 1.25rem !important; }
+        .text-3xl { font-size: 1.375rem !important; }
+        .text-4xl { font-size: 1.625rem !important; }
+        .text-5xl { font-size: 1.875rem !important; }
+        
+        /* Reduce button text */
+        button { font-size: 0.8125rem !important; }
+        
+        /* Reduce input text */
+        input, select, textarea { font-size: 0.8125rem !important; }
+        
+        /* Reduce label text */
+        label { font-size: 0.75rem !important; }
+        
+        /* Change all gray text to black for better visibility */
+        .text-gray-400, .text-slate-400,
+        .text-gray-500, .text-slate-500,
+        .text-gray-600, .text-slate-600,
+        .text-gray-700, .text-slate-700 {
+            color: #000000 !important;
+        }
+        
+        /* Change gray backgrounds to blue for bar graphs */
+        .bg-gray-200, .bg-slate-200,
+        .bg-gray-300, .bg-slate-300 {
+            background-color: #3b82f6 !important; /* Blue */
+        }
+        
+        /* Fix text visibility on dark navy/slate backgrounds */
+        .bg-slate-900, .bg-gray-900,
+        .bg-slate-800, .bg-gray-800,
+        [class*="bg-slate-9"], [class*="bg-gray-9"],
+        [class*="bg-slate-8"], [class*="bg-gray-8"] {
+            color: #ffffff !important;
+        }
+        
+        /* Ensure all children of dark backgrounds have white text */
+        .bg-slate-900 *, .bg-gray-900 *,
+        .bg-slate-800 *, .bg-gray-800 *,
+        [class*="bg-slate-9"] *, [class*="bg-gray-9"] *,
+        [class*="bg-slate-8"] *, [class*="bg-gray-8"] * {
+            color: #ffffff !important;
+        }
+        
+        /* Better contrast for muted text on dark backgrounds */
+        .bg-slate-900 .text-slate-400,
+        .bg-gray-900 .text-gray-400,
+        .bg-slate-800 .text-slate-400,
+        .bg-gray-800 .text-gray-400 {
+            color: #e5e7eb !important;
+        }
+        
+        .bg-slate-900 .text-slate-500,
+        .bg-gray-900 .text-gray-500,
+        .bg-slate-800 .text-slate-500,
+        .bg-gray-800 .text-gray-500 {
+            color: #f3f4f6 !important;
+        }
+        
+        .bg-slate-900 .text-slate-600,
+        .bg-gray-900 .text-gray-600,
+        .bg-slate-800 .text-slate-600,
+        .bg-gray-800 .text-gray-600 {
+            color: #f9fafb !important;
+        }
+        
+        /* Keep colored text visible */
+        .text-red-500, .text-red-600, .text-red-400,
+        .text-green-500, .text-green-600, .text-green-400,
+        .text-blue-500, .text-blue-600, .text-blue-400,
+        .text-yellow-500, .text-yellow-600, .text-yellow-400,
+        .text-white {
+            /* These should remain as-is */
+        }
+        
+        /* Chart text should be smaller and black */
+        .recharts-text,
+        .recharts-label,
+        .recharts-cartesian-axis-tick-value {
+            font-size: 0.6875rem !important;
+            fill: #000000 !important;
+        }
+        
+        /* Change recharts bar colors from gray to blue */
+        .recharts-bar-rectangle {
+            fill: #3b82f6 !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

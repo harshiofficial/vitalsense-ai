@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global font size adjustments */
+* {
+  font-size: 14px !important;
+}
+
+h1 {
+  font-size: 20px !important;
+}
+
+h2 {
+  font-size: 18px !important;
+}
+
+h3 {
+  font-size: 16px !important;
+}
+
+/* Improve text contrast on dark backgrounds */
+.text-slate-400,
+.text-gray-400,
+.text-slate-500,
+.text-gray-500 {
+  color: #e5e7eb !important; /* Much lighter gray */
+}
+
+.text-slate-600,
+.text-gray-600 {
+  color: #f3f4f6 !important; /* Very light gray */
+}
+
+/* Dark backgrounds should be darker */
+.bg-slate-900,
+.bg-gray-900 {
+  background-color: #0f172a !important; /* Darker navy */
+}
+
+.bg-slate-800,
+.bg-gray-800 {
+  background-color: #1e293b !important; /* Dark slate */
+}
+
+/* Improve card contrast */
+.bg-white {
+  background-color: #ffffff !important;
+}
+
+/* Better text on dark cards */
+.bg-slate-900 *,
+.bg-gray-900 *,
+.bg-slate-800 *,
+.bg-gray-800 * {
+  color: #f1f5f9 !important; /* Light text on dark bg */
+}
+
+/* Keep specific colors */
+.text-red-500,
+.text-red-600,
+.text-green-500,
+.text-green-600,
+.text-blue-500,
+.text-blue-600,
+.text-yellow-500,
+.text-yellow-600 {
+  /* Keep these as is */
+}
+
+/* Input fields */
+input,
+select,
+textarea {
+  font-size: 14px !important;
+}
+
+/* Buttons */
+button {
+  font-size: 14px !important;
+}
+
+/* Labels */
+label {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+/* Small text */
+.text-xs {
+  font-size: 11px !important;
+}
+
+.text-sm {
+  font-size: 13px !important;
+}
+
+.text-base {
+  font-size: 14px !important;
+}
+
+.text-lg {
+  font-size: 16px !important;
+}
+
+.text-xl {
+  font-size: 18px !important;
+}
+
+.text-2xl {
+  font-size: 20px !important;
+}
+
+.text-3xl {
+  font-size: 24px !important;
+}
+
+/* Chart text */
+.recharts-text {
+  font-size: 11px !important;
+}
+
+/* Sidebar text */
+.sidebar-text {
+  font-size: 13px !important;
+}

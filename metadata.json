@@ -1,0 +1,8 @@
+
+{
+  "name": "HemaPulse AI Anemia Diagnostic Suite",
+  "description": "A cutting-edge medical dashboard for anemia detection using PPG (Photoplethysmography) signal analysis and clinical metrics. It features interactive diagnostic tools, model performance visualization, and AI-powered medical insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,28 @@
+# HemaPulse AI - Python Dependencies
+
+# Core ML
+scikit-learn>=1.3.0
+joblib>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# API Server
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# WebSocket Server (Real-time streaming)
+websockets>=12.0
+
+# BLE Communication
+bleak>=0.21.0
+asyncio
+
+# HTTP Requests
+requests>=2.31.0
+
+# Data Visualization (for training)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For advanced features
+scipy>=1.11.0
